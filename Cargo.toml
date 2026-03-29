@@ -1,0 +1,29 @@
+[workspace]
+members = [
+    "crates/brain-constants",
+    "crates/brain-field",
+    "crates/brain-entity",
+    "crates/brain-metabolism",
+    "crates/brain-transducer",
+    "crates/brain-transducer-visual",
+    "crates/brain-effector",
+    "crates/brain-effector-digit",
+    "crates/brain-observer",
+    "crates/brain-core",
+    "crates/brain-runner",
+    "crates/brain-sim",
+    "crates/brain-viz",
+]
+resolver = "2"
+
+[workspace.dependencies]
+rand = "0.8"
+rand_chacha = "0.3"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+rayon = "1.10"
+ndarray = "0.16"
+ndarray-stats = "0.6"
+petgraph = "0.7"

@@ -1,0 +1,9 @@
+[package]
+name = "brain-field"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+brain-constants = { path = "../brain-constants" }
+rand = { workspace = true }
+rand_chacha = { workspace = true }

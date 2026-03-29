@@ -1,0 +1,38 @@
+name: Feature request
+description: 提出新能力、文档改进或研究方向 / Propose a feature or research improvement
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        新功能应尽量通过“补充或修正规则”实现，而不是为单一结果加补丁。
+
+        New features should preferably refine the law set rather than hard-code one desired outcome.
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你要解决的问题 / Problem statement
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 方案概述 / Proposal
+      description: 描述你想引入的机制、接口或文档改动。
+    validations:
+      required: true
+  - type: textarea
+    id: laws
+    attributes:
+      label: 与定律的一致性 / Law-level rationale
+      description: 说明它对应哪条规则、边界或架构映射。
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 备选方案 / Alternatives considered
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 验收标准 / Acceptance criteria
+      description: 你希望如何验证这个提案成功。

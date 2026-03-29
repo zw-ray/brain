@@ -1,0 +1,9 @@
+[package]
+name = "brain-effector"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+brain-constants = { path = "../brain-constants" }
+brain-entity = { path = "../brain-entity" }
+brain-field = { path = "../brain-field" }

@@ -1,0 +1,51 @@
+name: Bug report
+description: 报告缺陷、异常行为或与定律不一致的实现 / Report a bug or law inconsistency
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请尽量说明这是“局部规则失真”还是“单点实现错误”。
+
+        Please explain whether this is a broken general rule or a localized implementation error.
+  - type: textarea
+    id: summary
+    attributes:
+      label: 问题摘要 / Summary
+      description: 用一两句话描述问题。
+      placeholder: 例如：brain-viz HUD 与控制台评估轮次不一致
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望行为 / Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际行为 / Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤 / Reproduction steps
+      placeholder: |
+        1. cargo run --bin brain-viz -- --default
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 相关定律或文档 / Related law or document
+      description: 如果知道，请指出对应的 LAWS、ARCHITECTURE、EVALUATION 或 CONSTRAINTS 段落。
+  - type: textarea
+    id: environment
+    attributes:
+      label: 环境信息 / Environment
+      placeholder: OS, Rust version, command, seed, screenshot, logs

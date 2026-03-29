@@ -1,0 +1,23 @@
+[package]
+name = "brain-sim"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "brain-sim"
+path = "src/main.rs"
+
+[dependencies]
+brain-constants = { path = "../brain-constants" }
+brain-core = { path = "../brain-core" }
+brain-field = { path = "../brain-field" }
+brain-entity = { path = "../brain-entity" }
+brain-metabolism = { path = "../brain-metabolism" }
+brain-runner = { path = "../brain-runner" }
+brain-effector-digit = { path = "../brain-effector-digit" }
+brain-transducer-visual = { path = "../brain-transducer-visual" }
+brain-observer = { path = "../brain-observer" }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+rand = { workspace = true }
+rand_chacha = { workspace = true }

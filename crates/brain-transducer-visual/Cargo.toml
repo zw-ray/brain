@@ -1,0 +1,10 @@
+[package]
+name = "brain-transducer-visual"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+brain-transducer = { path = "../brain-transducer" }
+brain-constants = { path = "../brain-constants" }
+brain-field = { path = "../brain-field" }
+rand = { workspace = true }
+rand_chacha = { workspace = true }

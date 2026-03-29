@@ -1,0 +1,12 @@
+[package]
+name = "brain-observer"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+brain-constants = { path = "../brain-constants" }
+brain-field = { path = "../brain-field" }
+brain-entity = { path = "../brain-entity" }
+brain-metabolism = { path = "../brain-metabolism" }
+ndarray = { workspace = true }
+petgraph = { workspace = true }

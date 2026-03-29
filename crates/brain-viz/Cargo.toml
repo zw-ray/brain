@@ -1,0 +1,32 @@
+[package]
+name = "brain-viz"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "brain-viz"
+path = "src/main.rs"
+
+[dependencies]
+brain-constants = { path = "../brain-constants" }
+brain-core = { path = "../brain-core" }
+brain-field = { path = "../brain-field" }
+brain-entity = { path = "../brain-entity" }
+brain-metabolism = { path = "../brain-metabolism" }
+brain-observer = { path = "../brain-observer" }
+brain-runner = { path = "../brain-runner" }
+brain-transducer-visual = { path = "../brain-transducer-visual" }
+
+wgpu = "24"
+winit = "0.30"
+bytemuck = { version = "1", features = ["derive"] }
+glam = "0.29"
+pollster = "0.4"
+env_logger = "0.11"
+log = "0.4"
+rand = { workspace = true }
+rand_chacha = { workspace = true }
+
+egui = "0.31"
+egui-wgpu = "0.31"
+egui-winit = "0.31"
